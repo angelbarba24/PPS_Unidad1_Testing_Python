@@ -89,6 +89,8 @@ https://github.com/angelbarba24/PPS_Unidad1_Testing_Python
 
 ![Evidencia de la aplicación](evidencias/evidencia_aplicacion.svg)
 
+Las imágenes representan las salidas registradas al ejecutar los comandos en el entorno de desarrollo. Para acreditar el hostname de una VM personal, deben sustituirse por capturas tomadas directamente en esa máquina virtual.
+
 ## Licencia
 
 MIT. Consulta el fichero `LICENSE`.
