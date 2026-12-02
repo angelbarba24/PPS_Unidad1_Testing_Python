@@ -1,7 +1,11 @@
+Ejecución interactiva realizada en Kali Linux:
+$ python -m src.main
 Comprobador de palíndromos
-Introduce una frase (o escribe 'salir' para terminar): Anita lava la tina
-La frase es palíndroma.
-Introduce una frase (o escribe 'salir' para terminar): Python
+Introduce una frase (o escribe 'salir' para terminar): paloma
 La frase no es palíndroma.
+Introduce una frase (o escribe 'salir' para terminar): ana
+La frase es palíndroma.
+Introduce una frase (o escribe 'salir' para terminar): anita lava la tina
+La frase es palíndroma.
 Introduce una frase (o escribe 'salir' para terminar): salir
 Programa finalizado.
