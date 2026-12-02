@@ -79,6 +79,16 @@ Las pruebas comprueban frases palíndromas y no palíndromas, acentos, diéresis
 
 https://github.com/angelbarba24/PPS_Unidad1_Testing_Python
 
+## Evidencias de ejecución
+
+**Pruebas unitarias (9 métodos superados):**
+
+![Evidencia de unittest](evidencias/evidencia_pruebas.svg)
+
+**Ejecución interactiva de la aplicación:**
+
+![Evidencia de la aplicación](evidencias/evidencia_aplicacion.svg)
+
 ## Licencia
 
 MIT. Consulta el fichero `LICENSE`.
