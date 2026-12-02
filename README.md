@@ -29,9 +29,8 @@ PPS_Unidad1_Testing_Python/
 │   ├── __init__.py
 │   └── test_funciones.py
 ├── evidencias/
-│   ├── evidencia_pruebas.png
-│   ├── evidencia_aplicacion.png
-│   └── salidas de consola
+│   ├── salida_aplicacion.txt
+│   └── salida_unittest.txt
 ├── .gitignore
 ├── requirements.txt
 ├── README.md
@@ -40,19 +39,19 @@ PPS_Unidad1_Testing_Python/
 
 ## Instalación y ejecución
 
+### Kali Linux / Ubuntu / macOS
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m src.main
+```
+
 ### Windows (PowerShell)
 
 ```powershell
 py -3 -m venv .venv
 .venv\Scripts\Activate.ps1
-python -m src.main
-```
-
-### Linux / macOS
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
 python -m src.main
 ```
 
@@ -66,6 +65,8 @@ Desde el directorio raíz:
 python -m unittest discover -v
 ```
 
+He ejecutado la batería de pruebas en Kali Linux. El resultado fue **9 métodos ejecutados y OK**. La transcripción está en [evidencias/salida_unittest.txt](evidencias/salida_unittest.txt).
+
 Las pruebas comprueban frases palíndromas y no palíndromas, acentos, diéresis, signos, espacios, números, cadena vacía, ñ, Unicode combinado y tipos inválidos.
 
 ## Criterios de diseño
@@ -75,21 +76,15 @@ Las pruebas comprueban frases palíndromas y no palíndromas, acentos, diéresis
 - Una cadena vacía o sin caracteres alfanuméricos se considera palíndroma.
 - La normalización conserva la `ñ` para no confundirla con la `n`.
 
+## Evidencias y documentación
+
+- [Registro de ejecución interactiva](evidencias/salida_aplicacion.txt).
+- [Registro de pruebas unitarias](evidencias/salida_unittest.txt).
+- Las ocho capturas originales de mi máquina virtual Kali Linux se incorporan al informe y al paquete ZIP de entrega junto con este código.
+
 ## Repositorio público
 
 https://github.com/angelbarba24/PPS_Unidad1_Testing_Python
-
-## Evidencias de ejecución
-
-**Pruebas unitarias (9 métodos superados):**
-
-![Evidencia de unittest](evidencias/evidencia_pruebas.svg)
-
-**Ejecución interactiva de la aplicación:**
-
-![Evidencia de la aplicación](evidencias/evidencia_aplicacion.svg)
-
-Las imágenes representan las salidas registradas al ejecutar los comandos en el entorno de desarrollo. Para acreditar el hostname de una VM personal, deben sustituirse por capturas tomadas directamente en esa máquina virtual.
 
 ## Licencia
 
