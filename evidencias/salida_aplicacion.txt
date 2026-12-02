@@ -1,0 +1,7 @@
+Comprobador de palíndromos
+Introduce una frase (o escribe 'salir' para terminar): Anita lava la tina
+La frase es palíndroma.
+Introduce una frase (o escribe 'salir' para terminar): Python
+La frase no es palíndroma.
+Introduce una frase (o escribe 'salir' para terminar): salir
+Programa finalizado.
