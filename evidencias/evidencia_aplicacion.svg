@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="361" viewBox="0 0 1250 361">
+<rect width="100%" height="100%" rx="18" fill="#111827"/>
+<rect x="12" y="12" width="1226" height="48" rx="12" fill="#1f2937"/>
+<circle cx="34" cy="36" r="6" fill="#f87171"/><circle cx="56" cy="36" r="6" fill="#fbbf24"/><circle cx="78" cy="36" r="6" fill="#34d399"/>
+<text x="110" y="41" font-family="monospace" font-size="16" fill="#e5e7eb">Evidencia 2 - Ejecución interactiva</text>
+<text x="34" y="91" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#93c5fd">$ cd /mnt/data/Angel_Barba_Fernandez/testing_en_python</text>
+<text x="34" y="118" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#a7f3d0">$ python -m src.main</text>
+<text x="34" y="145" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#e5e7eb">Comprobador de palíndromos</text>
+<text x="34" y="172" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#e5e7eb">Introduce una frase (o escribe 'salir' para terminar): Anita lava la tina</text>
+<text x="34" y="199" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#e5e7eb">La frase es palíndroma.</text>
+<text x="34" y="226" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#e5e7eb">Introduce una frase (o escribe 'salir' para terminar): Python</text>
+<text x="34" y="253" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#e5e7eb">La frase no es palíndroma.</text>
+<text x="34" y="280" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#e5e7eb">Introduce una frase (o escribe 'salir' para terminar): salir</text>
+<text x="34" y="307" font-family="DejaVu Sans Mono,monospace" font-size="17" fill="#e5e7eb">Programa finalizado.</text>
+</svg>
