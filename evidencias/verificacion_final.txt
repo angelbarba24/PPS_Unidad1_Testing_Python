@@ -1,0 +1,23 @@
+test_acepta_marcas_combinadas_unicode (tests.test_funciones.TestEsPalindromo.test_acepta_marcas_combinadas_unicode)
+Las letras con marcas Unicode combinadas se normalizan correctamente. ... ok
+test_cadena_vacia_y_sin_caracteres_significativos (tests.test_funciones.TestEsPalindromo.test_cadena_vacia_y_sin_caracteres_significativos)
+La cadena vacía y el texto filtrado por completo se consideran palíndromos. ... ok
+test_conserva_la_distincion_entre_n_y_enie (tests.test_funciones.TestEsPalindromo.test_conserva_la_distincion_entre_n_y_enie)
+La ñ se mantiene como letra propia del alfabeto español. ... ok
+test_ignora_espacios_puntuacion_y_simbolos (tests.test_funciones.TestEsPalindromo.test_ignora_espacios_puntuacion_y_simbolos)
+Los caracteres que no son alfanuméricos no afectan al resultado. ... ok
+test_ignora_mayusculas_tildes_y_dieresis (tests.test_funciones.TestEsPalindromo.test_ignora_mayusculas_tildes_y_dieresis)
+La normalización debe ignorar el uso de mayúsculas y diacríticos. ... ok
+test_no_palindromos (tests.test_funciones.TestEsPalindromo.test_no_palindromos)
+Las cadenas asimétricas deben devolver False.
+test_palindromos_conocidos (tests.test_funciones.TestEsPalindromo.test_palindromos_conocidos)
+Las frases palíndromas habituales deben devolver True. ... ok
+test_rechaza_tipos_que_no_son_cadenas (tests.test_funciones.TestEsPalindromo.test_rechaza_tipos_que_no_son_cadenas)
+Los argumentos que no son str deben producir un TypeError claro. ... ok
+test_un_solo_caracter (tests.test_funciones.TestEsPalindromo.test_un_solo_caracter)
+Una cadena con un único carácter significativo es palíndroma. ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+OK
